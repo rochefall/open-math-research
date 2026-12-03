@@ -1,0 +1,5 @@
+# Transport LP rounding bound
+
+The source develops equivalent optimization models and evaluates a heuristic. Its future work names column-generation pricing and validation on operational data, rather than specifying an open theorem to translate. A simple bound on the paper's rounded-LP benchmark illuminates the empirical gap. On the completed metric network, the LP optimum routes each commodity directly. If every used direct arc carries volume at least delta times one vehicle's capacity, then rounding each fractional vehicle count up costs at most (1+1/delta) times the direct LP value; the rounded solution is feasible and thus gives the same approximation guarantee for the optimum. Without a positive lower bound on load scale, the LP gap is unbounded already for a single positive-cost road and demand epsilon times the vehicle capacity: the LP pays epsilon vehicle charges and the integral optimum pays one. Neither observation changes the benchmark or asserts an unproved performance guarantee for the paper's heuristic. Source, Sections 2.6, 3 and 6: https://arxiv.org/abs/2610.30139 .
+
+[Left to Solve problem](https://lefttosolve.com/p/arxiv-2610.30139)
