@@ -32,6 +32,14 @@ Research prepared in Codex for [@rochefall](https://github.com/rochefall). The w
 | Substring probability | Exact calculator for independent letter probabilities | [substring_probability.py](results/substring_probability.py) |
 | Cubic arctangent relations | Finite symbolic experiment and separate conjecture statement | [arctan_symbolic_rank.py](results/arctan_symbolic_rank.py) |
 | Randomized compass | Growth and repeat-draw results with separate conjecture statement | [random-compass-growth.md](results/random-compass-growth.md) |
+| [Nonlinear recurrences](https://math.stackexchange.com/questions/5153207) | Both parts proved in Lean, including the divisor gap and prime divisibility results | [nonlinear-recurrence-finiteness.lean](results/nonlinear-recurrence-finiteness.lean) |
+| [Triangular volumes of nearly cubic boxes](https://math.stackexchange.com/questions/5134959) | Two solutions. Lean checks the classification conditional on the published integral-point lists for LMFDB 36.a4 and 236.a1 | [triangular-cuboid-classification.lean](results/triangular-cuboid-classification.lean) · [LMFDB 36.a4](https://www.lmfdb.org/EllipticCurve/Q/36/a/4) · [LMFDB 236.a1](https://www.lmfdb.org/EllipticCurve/Q/236/a/1) |
+| [Alternating binomial log variance](https://math.stackexchange.com/questions/5128694) | Written proof of strict decrease for every index, with a Lean-checked contraction lemma | [alternating-binomial-log-variance.md](results/alternating-binomial-log-variance.md) · [alternating-binomial-log-contraction.lean](results/alternating-binomial-log-contraction.lean) |
+| [Square sums of divisor remainders](https://math.stackexchange.com/questions/5152147) | Lean proof of the six exceptions and explicit witnesses for all integers above 13 | [divisor-remainder-squares.lean](results/divisor-remainder-squares.lean) |
+| [Convex separation](https://math.stackexchange.com/questions/5152664) | Lean counterexample and sharp classification of the uniform guarantee | [convex-separation-thresholds.lean](results/convex-separation-thresholds.lean) |
+| [Ellipsoid orthants](https://math.stackexchange.com/questions/3431835) | Counterexamples to both readings, with exact Lean checks of the four-dimensional matrix and orthant witnesses | [ellipsoid-orthant-counterexample.lean](results/ellipsoid-orthant-counterexample.lean) |
+| [Binomial posterior means](https://math.stackexchange.com/questions/2262898) | Lean-checked quartic prior that violates log-concavity of the posterior means | [binomial-posterior-counterexample.lean](results/binomial-posterior-counterexample.lean) |
+| [Probability-product inequality](https://math.stackexchange.com/questions/4644691) | Lean-checked two-state counterexample and failure of quasiconcavity under rescaling | [probability-product-counterexample.lean](results/probability-product-counterexample.lean) |
 
 ## Conjecture statements
 
